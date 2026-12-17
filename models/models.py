@@ -20,5 +20,5 @@ default=fields.Date.context_today)
         ],
         string='Estado', default='recibida', required=True,
 )
-presupuesto = fields.Float(string='Presupuesto (€)')
-en_garantia = fields.Boolean(string='En garantía')
+    presupuesto = fields.Float(string='Presupuesto (€)')
+    en_garantia = fields.Boolean(string='En garantía')
