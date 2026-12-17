@@ -57,16 +57,16 @@ Una vez modificado, actualizamos el módulo y al buscar `Taller` en `Aplicacione
 Para realizar este ejercicio hay que añadir una nueva vista a `views.xml`.
 
 ### LISTA FILTRADA POR PENDIENTES Y ESTADO
-![tabla en pgadmin](capturas/cap11.png)
+![lista reparaciones](capturas/cap11.png)
 
 ### LISTA FILTRADA POR NÚMERO DE SERIE
-![tabla en pgadmin](capturas/cap12.png)
+![lista reparaciones por num serie](capturas/cap12.png)
 
 ### MÓDULO DESINSTALADO
-![tabla en pgadmin](capturas/cap13.png)
-![tabla en pgadmin](capturas/cap14.png)
+![desinstalación módulo](capturas/cap13.png)
+![comprobación desinstalación](capturas/cap14.png)
 
-### TABLAS PGADMIN TRAS DESINSTALAR
+### TABLA PGADMIN TRAS DESINSTALAR
 ![tabla en pgadmin](capturas/cap15.png)
 
 ### MÓDULO INSTALADO Y REPARACIÓN CREADA
